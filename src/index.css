@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@100;200;300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", ui-serif, Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-alabaster: #FAF9F6;
+  --color-sand: #F4F3EF;
+  --color-champagne: #C5A880;
+  --color-champagne-dark: #A98E65;
+}
+
+/* Custom premium scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF9F6;
+}
+::-webkit-scrollbar-thumb {
+  background: #D4D4D8;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C5A880;
+}
+
+/* Custom premium gold gradients */
+.gold-gradient-text {
+  background: linear-gradient(135deg, #A98E65 0%, #C5A880 50%, #A98E65 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.platinum-gradient-text {
+  background: linear-gradient(135deg, #71717a 0%, #a1a1aa 50%, #71717a 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-border-glow {
+  box-shadow: 0 0 10px rgba(197, 168, 128, 0.03);
+  border-color: rgba(197, 168, 128, 0.15);
+}
+
+.gold-border-glow:hover {
+  box-shadow: 0 0 15px rgba(197, 168, 128, 0.08);
+  border-color: rgba(197, 168, 128, 0.3);
+}
